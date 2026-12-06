@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cv-ats-roaster-cli"
+version = "0.1.0"
+description = "Offline CLI that audits junior CVs against job descriptions for ATS keyword match, weak bullets, and generates anti-fabrication rewrite prompts."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+authors = [{ name = "Andrés Valero" }]
+keywords = ["EMPLEO", "ats", "cv", "resume", "cli", "career"]
+dependencies = []
+
+[project.scripts]
+cvroast = "cvroast.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
